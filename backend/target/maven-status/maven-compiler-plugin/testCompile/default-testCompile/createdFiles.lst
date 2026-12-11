@@ -1,0 +1,4 @@
+com\erp\controller\DashboardControllerTest.class
+com\erp\controller\FacultyControllerTest.class
+com\erp\controller\AttendanceControllerTest.class
+com\erp\controller\StudentControllerTest.class

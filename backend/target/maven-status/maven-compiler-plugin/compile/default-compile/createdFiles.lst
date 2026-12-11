@@ -1,0 +1,12 @@
+com\erp\entity\Faculty.class
+com\erp\repository\StudentRepository.class
+com\erp\repository\AttendanceRepository.class
+com\erp\controller\StudentController.class
+com\erp\ErpApplication.class
+com\erp\controller\FacultyController.class
+com\erp\entity\Student.class
+com\erp\controller\AttendanceController.class
+com\erp\controller\DashboardController.class
+com\erp\config\SecurityConfig.class
+com\erp\entity\Attendance.class
+com\erp\repository\FacultyRepository.class

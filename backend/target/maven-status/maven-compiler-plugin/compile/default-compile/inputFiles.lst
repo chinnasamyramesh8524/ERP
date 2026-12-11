@@ -1,0 +1,12 @@
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\config\SecurityConfig.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\controller\AttendanceController.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\controller\DashboardController.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\controller\FacultyController.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\controller\StudentController.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\entity\Attendance.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\entity\Faculty.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\entity\Student.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\ErpApplication.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\repository\AttendanceRepository.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\repository\FacultyRepository.java
+D:\ERP-Management-System\ERP-Management-System\backend\src\main\java\com\erp\repository\StudentRepository.java
