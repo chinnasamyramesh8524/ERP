@@ -73,3 +73,22 @@ Admin can create, update and delete records. Faculty can view records and mark a
 
 ## Important project explanation
 React renders the user interface. Axios sends HTTP requests to Spring Boot REST controllers. The service layer contains business logic. Spring Data JPA communicates with MySQL. Spring Security checks the logged-in user's role before allowing protected operations.
+
+## Container deployment
+
+```bash
+docker compose up --build
+```
+
+Services:
+- Frontend: http://localhost:5173
+- Backend: http://localhost:8080
+- MySQL: localhost:3306
+
+Set `MYSQL_ROOT_PASSWORD` before deploying outside local development:
+
+```bash
+MYSQL_ROOT_PASSWORD=change-me docker compose up --build
+```
+
+For Azure deployment, install Azure CLI and AZD, then authenticate and provision the planned App Service and MySQL resources.
