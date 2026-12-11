@@ -1,6 +1,7 @@
 # College ERP Management System
 
 A beginner-friendly full-stack ERP starter built with React, Spring Boot, Spring Security HTTP Basic authentication, Spring Data JPA and MySQL.
+website https://collegestudenterp.vercel.app/
 
 ## Features
 - Login with Admin or Faculty demo account
