@@ -1,5 +1,5 @@
 import axios from 'axios'
-const api = axios.create({ baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080/api' })
+const api = axios.create({ baseURL: import.meta.env.VITE_API_BASE_URL || '/api' })
 export function setCredentials(username, password) {
   api.defaults.auth = { username, password }
   localStorage.setItem('erpUser', username)

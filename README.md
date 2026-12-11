@@ -92,3 +92,16 @@ MYSQL_ROOT_PASSWORD=change-me docker compose up --build
 ```
 
 For Azure deployment, install Azure CLI and AZD, then authenticate and provision the planned App Service and MySQL resources.
+
+## Deploy frontend to Vercel
+
+The repository includes `vercel.json` for Vite frontend deployment.
+
+1. In Vercel, import `https://github.com/chinnasamyramesh8524/ERP.git`.
+2. Set `VITE_API_BASE_URL` to the public URL of the Spring Boot backend, ending in `/api`.
+3. Deploy. The frontend can be hosted by Vercel while the Java backend and MySQL database must run on another host.
+
+Example:
+```text
+VITE_API_BASE_URL=https://your-backend.example.com/api
+```
